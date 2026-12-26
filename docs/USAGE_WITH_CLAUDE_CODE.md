@@ -9,7 +9,7 @@ This guide shows how to run Claude Code through ekai-gateway for multi‑provide
 - Works with standard Claude Code env vars
 
 ## Prerequisites
-- Node.js 18+ and npm
+- Node.js 18+ and pnpm
 - API keys for any providers you plan to use
 
 ## Install and Run the Gateway

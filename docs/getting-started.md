@@ -9,12 +9,12 @@ This is a quick-start for running Ekai Gateway locally. For detailed client setu
 ## Prerequisites
 
 - Node.js v18 or newer  
-- npm or Docker  
+- pnpm or Docker
 - At least one provider API key (OpenAI, Anthropic, Google Gemini, xAI, or OpenRouter)
 
 ---
 
-## Local Setup (npm)
+## Local Setup (pnpm)
 
 1. Clone the repository  
    ```bash

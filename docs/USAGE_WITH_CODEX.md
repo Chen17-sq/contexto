@@ -8,7 +8,7 @@ This guide walks through configuring Codex to use ekai-gateway for unified multi
 - Centralized usage and cost tracking at `http://localhost:3000`
 
 ## Prerequisites
-- Node.js 18+ and npm
+- Node.js 18+ and pnpm
 - Codex installed
 - API keys for any providers you plan to use
 
